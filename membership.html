@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Membership | Night Shift</title>
+<meta content="Support Night Shift and get every episode a day early, with no ads. Free, Member and Patron tiers, monthly or yearly." name="description"/>
+<meta content="#110d14" name="theme-color"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/css/style.min.css" rel="stylesheet"/>
+<script>
+    /* Runs before the page draws: marks that scripts work, and applies the
+       saved theme so there is no flash. Storage can be blocked (for example
+       inside a frame), so every read is wrapped. */
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      try {
+        if (localStorage.getItem("nightshift-theme") === "day") root.setAttribute("data-theme", "day");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="page-membership">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header="">
+<div class="container header-inner">
+<a aria-label="Night Shift, home" class="brand" href="index.html">
+<svg aria-hidden="true" class="brand-mark" focusable="false" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 9.3 11.4A7.5 7.5 0 0 1 12.7 2.5z" fill="currentColor"></path></svg>
+<span>Night Shift</span>
+</a>
+<div class="header-tools">
+<button aria-label="Day theme" aria-pressed="false" class="theme-toggle" data-theme-toggle="" type="button">
+<svg aria-hidden="true" class="ic ic-moon" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008"></path></svg><svg aria-hidden="true" class="ic ic-sun" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"></path><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"></path></svg>
+</button>
+<a class="btn btn-primary btn-sm header-cta" href="membership.html">Subscribe free</a>
+</div>
+<input aria-controls="site-nav" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="checkbox"/>
+<label class="nav-toggle-btn" for="nav-toggle">
+<svg aria-hidden="true" class="ic ic-open" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 6l16 0"></path><path d="M4 12l16 0"></path><path d="M4 18l16 0"></path></svg><svg aria-hidden="true" class="ic ic-close" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6l-12 12"></path><path d="M6 6l12 12"></path></svg>
+</label>
+<nav aria-label="Main" class="site-nav" id="site-nav">
+<ul class="nav-list">
+<li><a href="episodes.html">Episodes</a></li>
+<li><a href="about.html">About</a></li>
+<li><a aria-current="page" href="membership.html">Membership</a></li>
+<li><a href="live.html">Live shows</a></li>
+<li><a href="advertise.html">Advertise</a></li>
+<li class="pages-item">
+<details class="pages-menu" data-dropdown="">
+<summary>Pages <svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 9l6 6l6 -6"></path></svg></summary>
+<div class="pages-panel">
+<div>
+<h2>Show home</h2>
+<ul>
+<li><a href="index.html">Show home<span>One weekly show</span></a></li>
+</ul>
+</div>
+<div>
+<h2>Inner pages</h2>
+<ul>
+<li><a href="episode.html">Episode</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="404.html">404 page</a></li>
+</ul>
+</div>
+</div>
+</details>
+</li>
+</ul>
+<div class="nav-pages">
+<div>
+<h2>Show home</h2>
+<ul>
+<li><a href="index.html">Show home</a></li>
+</ul>
+</div>
+<div>
+<h2>Inner pages</h2>
+<ul>
+<li><a href="episode.html">Episode</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="404.html">404 page</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</header>
+<p role="note" style="text-align:center;margin:0;padding:.65rem 1rem;font-size:.875rem;background:#272727;color:#fff">Podcast website concept · fictional editorial content, sample audio, illustrative artwork and membership examples.</p><main id="main">
+<section aria-labelledby="page-title" class="page-hero page-hero--center" data-section="hero-page">
+<div aria-hidden="true" class="hero-glow"></div>
+<div class="container">
+<div class="page-hero-inner">
+<ol aria-label="Breadcrumb" class="crumbs crumbs--center">
+<li><a href="index.html">Home</a></li>
+<li aria-current="page">Membership</li>
+</ol>
+<p class="eyebrow">Membership</p>
+<h1 class="h1" id="page-title">Listener-funded, <em class="hl-word">ad-light</em>, free to hear.</h1>
+<p class="lede">The public feed is free and always will be. Membership pays for the field trips, the transcripts and the guests. In return, you get the show early and without ads.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="tiers-title" class="section section--raised" data-section="pricing-tiers" id="tiers">
+<div class="container" data-pricing="">
+<div class="section-head section-head--center">
+<p class="eyebrow">Support the show</p>
+<h2 class="h2" id="tiers-title">Keep the lights <em class="hl-word">on</em>.</h2>
+<p class="lede">Night Shift is paid for by listeners. Three tiers, no contracts, and the public feed stays free forever.</p>
+<fieldset aria-label="Billing period" class="switch">
+<input checked="" data-billing-choice="" id="tiers-monthly" name="tiers-billing" type="radio" value="monthly"/>
+<label for="tiers-monthly">Monthly</label>
+<input data-billing-choice="" id="tiers-yearly" name="tiers-billing" type="radio" value="yearly"/>
+<label for="tiers-yearly">Yearly <span class="switch-save">2 months free</span></label>
+</fieldset>
+</div>
+<ul class="tier-grid">
+<li class="tier" data-reveal="">
+<div>
+<h3 class="tier-name">Free listener</h3>
+<p class="tier-price">
+<span class="tier-amount">$0</span><span class="tier-per">forever</span>
+</p>
+<p class="tier-blurb">Every public episode, the day it comes out.</p>
+</div>
+<ul class="check-list">
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>All episodes, Thursdays at midnight</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>Full transcripts and chapters</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>The Dispatch newsletter, weekly</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>The listener voicemail line</span></li>
+</ul>
+<a class="btn btn-secondary btn-block" href="membership.html#join">Subscribe free</a>
+</li>
+<li class="tier tier--featured" data-reveal="">
+<p class="badge tier-badge">Most popular</p>
+<div>
+<h3 class="tier-name">Member</h3>
+<p class="tier-price">
+<span class="price-monthly"><span class="tier-amount">$5</span> <span class="tier-per">per month</span></span>
+<span class="price-yearly"><span class="tier-amount">$50</span> <span class="tier-per">per year</span></span>
+</p>
+<p class="tier-blurb">The show a day early, with no ads.</p>
+</div>
+<ul class="check-list">
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>Everything in Free</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>An ad-free private feed</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>Episodes on Wednesday night, a day early</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>One bonus episode a month</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>48-hour presale for live shows</span></li>
+</ul>
+<a class="btn btn-primary btn-block" href="membership.html#join">Become a member</a>
+</li>
+<li class="tier" data-reveal="">
+<div>
+<h3 class="tier-name">Patron</h3>
+<p class="tier-price">
+<span class="price-monthly"><span class="tier-amount">$12</span> <span class="tier-per">per month</span></span>
+<span class="price-yearly"><span class="tier-amount">$120</span> <span class="tier-per">per year</span></span>
+</p>
+<p class="tier-blurb">For the people who keep us on the road.</p>
+</div>
+<ul class="check-list">
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>Everything in Member</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>A quarterly Q&amp;A call with the hosts</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>Your name in the season credits</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>Two live show tickets a year</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>A signed season print, mailed to you</span></li>
+</ul>
+<a class="btn btn-secondary btn-block" href="membership.html#join">Become a patron</a>
+</li>
+</ul>
+<p class="tier-note">Prices in USD. Cancel any time. You keep access until the end of the billing period.</p>
+</div>
+</section>
+<section aria-labelledby="compare-title" class="section" data-section="pricing-compare">
+<div class="container">
+<div class="section-head section-head--center">
+<p class="eyebrow">Compare</p>
+<h2 class="h2" id="compare-title">What each tier <em class="hl-word">gets</em>.</h2>
+</div>
+<div class="table-wrap" data-reveal="">
+<table class="compare">
+<caption>Every tier can be changed or canceled at any time.</caption>
+<thead>
+<tr><th scope="col">Feature</th><th scope="col">Free</th><th class="col-featured" scope="col">Member</th><th scope="col">Patron</th></tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Every public episode</th>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td class="col-featured"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+</tr>
+<tr>
+<th scope="row">Transcripts and chapters</th>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td class="col-featured"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+</tr>
+<tr>
+<th scope="row">The Dispatch newsletter</th>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td class="col-featured"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+</tr>
+<tr>
+<th scope="row">Ad-free private feed</th>
+<td><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td class="col-featured"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+</tr>
+<tr>
+<th scope="row">Episodes a day early</th>
+<td><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td class="col-featured"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+</tr>
+<tr>
+<th scope="row">A bonus episode every month</th>
+<td><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td class="col-featured"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+</tr>
+<tr>
+<th scope="row">Members' archive (seasons 1 and 2)</th>
+<td><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td class="col-featured"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+</tr>
+<tr>
+<th scope="row">Live show presale</th>
+<td><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td class="col-featured">48 hours</td>
+<td>72 hours</td>
+</tr>
+<tr>
+<th scope="row">Quarterly call with the hosts</th>
+<td><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td class="col-featured"><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+</tr>
+<tr>
+<th scope="row">Name in the season credits</th>
+<td><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td class="col-featured"><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span class="visually-hidden">Included</span></td>
+</tr>
+<tr>
+<th scope="row">Live show tickets</th>
+<td><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td class="col-featured"><span aria-hidden="true" class="no">-</span><span class="visually-hidden">Not included</span></td>
+<td>2 a year</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section aria-labelledby="steps-title" class="section tone-invert" data-section="steps-daybreak">
+<div class="container">
+<div class="section-head section-head--center">
+<p class="eyebrow">How membership works</p>
+<h2 class="h2" id="steps-title">Three steps to the <em class="hl-word">early</em> feed.</h2>
+<p class="lede">Membership pays for the field kit, the transcripts, and the two of us. In return you get the show a day early, with no ads, in the app you already use.</p>
+</div>
+<ol class="steps">
+<li class="step" data-reveal="">
+<span class="step-num">01</span>
+<h3 class="step-title">Pick a tier</h3>
+<p>Free listener, Member, or Patron. Switch or cancel any time. You keep access until the end of the billing period.</p>
+</li>
+<li class="step" data-reveal="">
+<span class="step-num">02</span>
+<h3 class="step-title">Add your private feed</h3>
+<p>One link, pasted into any podcast app. Ad-free episodes and member bonuses arrive in it by themselves.</p>
+<div class="feed-card">
+<span class="feed-label">Your private feed</span>
+<span class="feed-url" data-copy-source="">Private feed available when connected</span>
+<button class="feed-copy" data-copy="Sample private feed — not connected" type="button">Copy</button>
+</div>
+</li>
+<li class="step" data-reveal="">
+<span class="step-num">03</span>
+<h3 class="step-title">Hear it first</h3>
+<p>Members get every episode on Wednesday night, a full day early, plus a 48-hour presale for live shows and a bonus episode each month.</p>
+</li>
+</ol>
+</div>
+</section>
+<section aria-labelledby="gift-title" class="section" data-section="cta-gift" id="gift">
+<div class="container gift">
+<div data-reveal="">
+<p class="eyebrow">Gift a membership</p>
+<h2 class="h2" id="gift-title">Know someone who works <em class="hl-word">nights</em>?</h2>
+<p class="lede">Give them a year of Night Shift: every episode early, no ads, and the members' archive. We email a gift card on the date you choose.</p>
+<ul class="check-list my-5">
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>3, 6 or 12 months, paid once</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>Add a note, and pick the day it arrives</span></li>
+<li><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l5 5l10 -10"></path></svg><span>No card details needed from them</span></li>
+</ul>
+<a class="btn btn-primary" href="#join"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 9a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1l0 -2"></path><path d="M12 8l0 13"></path><path d="M19 12v7a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-7"></path><path d="M7.5 8a2.5 2.5 0 0 1 0 -5a4.8 8 0 0 1 4.5 5a4.8 8 0 0 1 4.5 -5a2.5 2.5 0 0 1 0 5"></path></svg> Give a membership</a>
+</div>
+<div data-reveal=""><div aria-hidden="true" class="gift-card">
+<span class="brand"><svg aria-hidden="true" class="brand-mark" focusable="false" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 9.3 11.4A7.5 7.5 0 0 1 12.7 2.5z" fill="currentColor"></path></svg><span>Night Shift</span></span>
+<div>
+<p class="gift-card-label">A year of membership</p>
+<p class="gift-card-amount">$50</p>
+</div>
+</div></div>
+</div>
+</section>
+<section aria-labelledby="join-title" class="section section--raised" data-section="forms-join" id="join">
+<div class="container join-grid">
+<div>
+<p class="eyebrow">Join</p>
+<h2 class="h2" id="join-title">Start your <em class="hl-word">membership</em>.</h2>
+<p class="lede">Pick a tier and tell us where to send your private feed. You can change your tier at any time.</p>
+<ul class="feature-list">
+<li><span class="feature-icon"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6"></path><path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0"></path><path d="M8 11v-4a4 4 0 1 1 8 0v4"></path></svg></span><span><strong>Secure payment</strong>Connect your own payment provider. The demo form does not take payments.</span></li>
+<li><span class="feature-icon"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 11a9 9 0 0 1 9 9"></path></svg></span><span><strong>Your feed in minutes</strong>The private feed link arrives by email right after you join.</span></li>
+</ul>
+</div>
+<form action="#" class="form-card" data-success="Welcome in. Your private feed link is on its way to your inbox." method="post" novalidate="" onsubmit="event.preventDefault(); event.stopImmediatePropagation(); this.querySelector('[data-preview-status]').textContent='Preview only. No information was sent.'; return false;">
+<fieldset class="field fieldset-reset">
+<legend class="field-label">Tier</legend>
+<div class="choice-grid">
+<div class="choice"><input checked="" id="join-member" name="tier" required="" type="radio" value="member"/><label for="join-member">Member<span>$5 a month</span></label></div>
+<div class="choice"><input id="join-patron" name="tier" required="" type="radio" value="patron"/><label for="join-patron">Patron<span>$12 a month</span></label></div>
+<div class="choice"><input id="join-gift" name="tier" required="" type="radio" value="gift"/><label for="join-gift">Gift<span>From $15</span></label></div>
+</div>
+</fieldset>
+<div class="form-grid form-grid--2 mt-5">
+<div class="field"><label class="field-label" for="join-name">Name</label><input autocomplete="name" class="input" id="join-name" name="name" required=""/></div>
+<div class="field"><label class="field-label" for="join-email">Email</label><input autocomplete="email" class="input" id="join-email" name="email" required="" type="email"/></div>
+<div class="field span-2">
+<label class="field-label" for="join-app">Your podcast app <span class="subtle">(optional)</span></label>
+<select class="select" id="join-app" name="app">
+<option value="">Choose an app</option>
+<option>An app on my phone</option>
+<option>A desktop app</option>
+<option>A web browser</option>
+</select>
+</div>
+<label class="check span-2"><input data-error="Please accept the terms to continue." name="terms" required="" type="checkbox"/> <span>I agree to the <a class="link" href="terms.html">terms</a> and the <a class="link" href="privacy.html">privacy policy</a>.</span></label>
+<button class="btn btn-primary btn-block span-2" type="submit">Continue</button>
+</div>
+<p class="form-status" data-form-status="" hidden="" role="status"></p>
+<p data-preview-status="" role="status">Preview only — submission is not connected.</p></form>
+</div>
+</section>
+<section aria-labelledby="faq-title" class="section section--raised" data-section="faq-sticky" id="faq">
+<div class="container faq-grid">
+<div class="faq-intro">
+<p class="eyebrow">Questions</p>
+<h2 class="h2" id="faq-title">Before you clock <em class="hl-word">in</em>.</h2>
+<p class="lede">Anything else? Leave it on the listener line or write to <a class="link" href="contact.html">Contact information</a>. We answer between shifts.</p>
+</div>
+<div class="faq-list">
+<details class="faq-item" name="faq" open="">
+<summary>Can I switch between monthly and yearly? <svg aria-hidden="true" class="ic faq-chev" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 9l6 6l6 -6"></path></svg></summary>
+<div class="faq-body"><p>Yes. Switch from your account page. The new price starts at your next billing date.</p></div>
+</details>
+<details class="faq-item" name="faq">
+<summary>How does the private feed work? <svg aria-hidden="true" class="ic faq-chev" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 9l6 6l6 -6"></path></svg></summary>
+<div class="faq-body"><p>It is a personal link you paste into your podcast app once. Member episodes then arrive in it by themselves, a day early and without ads.</p></div>
+</details>
+<details class="faq-item" name="faq">
+<summary>What happens if I cancel? <svg aria-hidden="true" class="ic faq-chev" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 9l6 6l6 -6"></path></svg></summary>
+<div class="faq-body"><p>You keep member access until the end of the period you paid for. After that, the public feed keeps working as before.</p></div>
+</details>
+<details class="faq-item" name="faq">
+<summary>Can I get a refund? <svg aria-hidden="true" class="ic faq-chev" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 9l6 6l6 -6"></path></svg></summary>
+<div class="faq-body"><p>If you joined in the last 14 days and have not used the members' archive, write to us and we will refund you.</p></div>
+</details>
+<details class="faq-item" name="faq">
+<summary>Do you offer student or hardship rates? <svg aria-hidden="true" class="ic faq-chev" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 9l6 6l6 -6"></path></svg></summary>
+<div class="faq-body"><p>Yes. Write to us and tell us what you can pay. Nobody is turned away.</p></div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer" data-section="footer-main">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a aria-label="Night Shift, home" class="brand" href="index.html">
+<svg aria-hidden="true" class="brand-mark" focusable="false" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 9.3 11.4A7.5 7.5 0 0 1 12.7 2.5z" fill="currentColor"></path></svg>
+<span>Night Shift</span>
+</a>
+<p class="footer-blurb">A weekly interview show about the people who work while the city sleeps. Made in a small room, late, by two people who used to work nights too.</p>
+<ul aria-label="Follow the show" class="socials">
+<li><a aria-label="RSS feed" href="#subscribe"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 11a9 9 0 0 1 9 9"></path></svg></a></li>
+<li><a aria-label="Email us" href="contact.html"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10"></path><path d="M3 7l9 6l9 -6"></path></svg></a></li>
+<li><a aria-label="Listener line" href="contact.html#pitch"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"></path></svg></a></li>
+<li><a aria-label="All episodes" href="episodes.html"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 5a3 3 0 0 1 3 -3a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3a3 3 0 0 1 -3 -3l0 -5"></path><path d="M5 10a7 7 0 0 0 14 0"></path><path d="M8 21l8 0"></path><path d="M12 17l0 4"></path></svg></a></li>
+</ul>
+</div>
+<nav aria-label="Show" class="footer-col">
+<h2>Show</h2>
+<ul>
+<li><a href="episodes.html">All episodes</a></li>
+<li><a href="episode.html">Latest episode</a></li>
+<li><a href="about.html">About the show</a></li>
+<li><a href="live.html">Live shows</a></li>
+</ul>
+</nav>
+<nav aria-label="Support" class="footer-col">
+<h2>Support</h2>
+<ul>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="membership.html#gift">Gift a membership</a></li>
+<li><a href="advertise.html">Advertise</a></li>
+<li><a href="contact.html#pitch">Pitch a story</a></li>
+</ul>
+</nav>
+<nav aria-label="More" class="footer-col">
+<h2>More</h2>
+<ul>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="footer-col footer-news">
+<h2>The Dispatch</h2>
+<p>The new episode and one story that did not make the cut, every Thursday.</p>
+<form action="#" class="inline-form footer-form" method="post" novalidate="" onsubmit="event.preventDefault(); event.stopImmediatePropagation(); this.querySelector('[data-preview-status]').textContent='Preview only. No information was sent.'; return false;">
+<div class="field">
+<label class="visually-hidden" for="footer-email">Email address</label>
+<div class="input-row">
+<input autocomplete="email" class="input" id="footer-email" name="email" placeholder="you@example.com" required="" type="email"/>
+<button aria-label="Subscribe" class="btn btn-primary" type="submit"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l14 0"></path><path d="M13 18l6 -6"></path><path d="M13 6l6 6"></path></svg></button>
+</div>
+</div>
+<p class="form-status" data-form-status="" hidden="" role="status"></p>
+<p data-preview-status="" role="status">Preview only — submission is not connected.</p></form>
+</div>
+</div>
+<div class="footer-legal">
+<p>© 2026 Night Shift Media. Illustrative podcast concept; sample audio and editorial content.</p>
+<ul>
+<li><a href="privacy.html">Privacy</a></li>
+<li><a href="terms.html">Terms</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<div class="mini-player" data-mini-player="" hidden="">
+<div aria-hidden="true" class="tile tile--micro tile--tangerine" data-mini-tile=""><span class="tile-ep">Ep.</span><span class="tile-num" data-mini-num="">047</span></div>
+<div class="mini-info">
+<p class="mini-kicker" data-mini-kicker="">Now playing</p>
+<p class="mini-title"><a data-mini-title="" href="episode.html">Night Shift</a></p>
+</div>
+<div class="mini-controls">
+<button aria-label="Back 15 seconds" class="ctl ctl-skip" data-mini-skip="-15" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M8 20h2a1 1 0 0 0 1 -1v-1a1 1 0 0 0 -1 -1h-2v-3h3"></path><path d="M15 18a6 6 0 1 0 0 -12h-11"></path><path d="M5 14v6"></path><path d="M7 9l-3 -3l3 -3"></path></svg></button>
+<button aria-label="Play" aria-pressed="false" class="ctl ctl-play" data-mini-toggle="" type="button"><svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg></button>
+<button aria-label="Forward 15 seconds" class="ctl ctl-skip" data-mini-skip="15" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M17 9l3 -3l-3 -3"></path><path d="M9 18a6 6 0 1 1 0 -12h11"></path><path d="M16 20h2a1 1 0 0 0 1 -1v-1a1 1 0 0 0 -1 -1h-2v-3h3"></path><path d="M13 14v6"></path></svg></button>
+<button aria-label="Close the player" class="ctl mini-close" data-mini-close="" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6l-12 12"></path><path d="M6 6l12 12"></path></svg></button>
+</div>
+<div class="mini-bar">
+<span data-mini-current="">0:00</span>
+<div aria-label="Position in episode" aria-valuemax="0" aria-valuemin="0" aria-valuenow="0" aria-valuetext="0:00" class="mini-track" data-mini-track="" role="slider" tabindex="0"></div>
+<span data-mini-total="">0:00</span>
+</div>
+</div>
+<script defer="" src="assets/js/app.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Live shows | Night Shift</title>
+<meta content="Night Shift live: a guest from the city we are in, recorded in front of an audience. Winter 2026 dates in Portland, Chicago and Brooklyn." name="description"/>
+<meta content="#110d14" name="theme-color"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/css/style.min.css" rel="stylesheet"/>
+<script>
+    /* Runs before the page draws: marks that scripts work, and applies the
+       saved theme so there is no flash. Storage can be blocked (for example
+       inside a frame), so every read is wrapped. */
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      try {
+        if (localStorage.getItem("nightshift-theme") === "day") root.setAttribute("data-theme", "day");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="page-live">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header="">
+<div class="container header-inner">
+<a aria-label="Night Shift, home" class="brand" href="index.html">
+<svg aria-hidden="true" class="brand-mark" focusable="false" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 9.3 11.4A7.5 7.5 0 0 1 12.7 2.5z" fill="currentColor"></path></svg>
+<span>Night Shift</span>
+</a>
+<div class="header-tools">
+<button aria-label="Day theme" aria-pressed="false" class="theme-toggle" data-theme-toggle="" type="button">
+<svg aria-hidden="true" class="ic ic-moon" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008"></path></svg><svg aria-hidden="true" class="ic ic-sun" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"></path><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"></path></svg>
+</button>
+<a class="btn btn-primary btn-sm header-cta" href="membership.html">Subscribe free</a>
+</div>
+<input aria-controls="site-nav" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="checkbox"/>
+<label class="nav-toggle-btn" for="nav-toggle">
+<svg aria-hidden="true" class="ic ic-open" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 6l16 0"></path><path d="M4 12l16 0"></path><path d="M4 18l16 0"></path></svg><svg aria-hidden="true" class="ic ic-close" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6l-12 12"></path><path d="M6 6l12 12"></path></svg>
+</label>
+<nav aria-label="Main" class="site-nav" id="site-nav">
+<ul class="nav-list">
+<li><a href="episodes.html">Episodes</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li><a aria-current="page" href="live.html">Live shows</a></li>
+<li><a href="advertise.html">Advertise</a></li>
+<li class="pages-item">
+<details class="pages-menu" data-dropdown="">
+<summary>Pages <svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 9l6 6l6 -6"></path></svg></summary>
+<div class="pages-panel">
+<div>
+<h2>Show home</h2>
+<ul>
+<li><a href="index.html">Show home<span>One weekly show</span></a></li>
+</ul>
+</div>
+<div>
+<h2>Inner pages</h2>
+<ul>
+<li><a href="episode.html">Episode</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="404.html">404 page</a></li>
+</ul>
+</div>
+</div>
+</details>
+</li>
+</ul>
+<div class="nav-pages">
+<div>
+<h2>Show home</h2>
+<ul>
+<li><a href="index.html">Show home</a></li>
+</ul>
+</div>
+<div>
+<h2>Inner pages</h2>
+<ul>
+<li><a href="episode.html">Episode</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="404.html">404 page</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</header>
+<p role="note" style="text-align:center;margin:0;padding:.65rem 1rem;font-size:.875rem;background:#272727;color:#fff">Podcast website concept · fictional editorial content, sample audio, illustrative artwork and membership examples.</p><main id="main">
+<section aria-labelledby="page-title" class="page-hero" data-section="hero-page">
+<div aria-hidden="true" class="hero-glow"></div>
+<div class="container">
+<div class="page-hero-inner">
+<ol aria-label="Breadcrumb" class="crumbs">
+<li><a href="index.html">Home</a></li>
+<li aria-current="page">Live shows</li>
+</ol>
+<p class="eyebrow">Live shows</p>
+<h1 class="h1" id="page-title">The show, <em class="hl-word">live</em>, after dark.</h1>
+<p class="lede">Once a season we take the show on the road. A local guest, the two of us, and a room full of people who are usually still awake at this hour anyway.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="venues-title" class="section" data-section="events-venues" id="tickets">
+<div class="container">
+<div class="section-head section-head--split">
+<div>
+<p class="eyebrow">Winter 2026</p>
+<h2 class="h2" id="venues-title">Three cities, three <em class="hl-word">nights</em>.</h2>
+</div>
+<p class="section-note">All shows are 18 and over. Doors at 8:30 or 9 p.m.</p>
+</div>
+<ul class="venue-grid">
+<li data-reveal="">
+<article class="venue">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo--warm" decoding="async" height="1067" loading="lazy" src="assets/img/scene-venue.jpg" width="1600"/>
+<p class="show-date"><span class="show-day">14</span><span class="show-month">Nov</span></p>
+<div class="venue-body">
+<h3 class="show-city">Portland, OR</h3>
+<p class="show-venue"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"></path><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0"></path></svg> Aldercroft Hall <span class="dot"></span> Doors 9:00 p.m.</p>
+<p>The Harbor Edition, with a river bar pilot.</p>
+<div class="show-action">
+<a class="btn btn-primary btn-sm" href="#waitlist"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M15 5l0 2"></path><path d="M15 11l0 2"></path><path d="M15 17l0 2"></path><path d="M5 5h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-3a2 2 0 0 0 0 -4v-3a2 2 0 0 1 2 -2"></path></svg> Tickets from $28</a>
+</div>
+</div>
+</article>
+</li>
+<li data-reveal="">
+<article class="venue">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo--warm" decoding="async" height="1067" loading="lazy" src="assets/img/scene-venue-2.jpg" width="1600"/>
+<p class="show-date"><span class="show-day">05</span><span class="show-month">Dec</span></p>
+<div class="venue-body">
+<h3 class="show-city">Chicago, IL</h3>
+<p class="show-venue"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"></path><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0"></path></svg> The Lantern Room <span class="dot"></span> Doors 8:30 p.m.</p>
+<p>The Rail Yard Edition, with an overnight switch operator.</p>
+<div class="show-action">
+<span class="badge badge--quiet">Sample event</span>
+<a class="btn btn-primary btn-sm" href="#waitlist"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M15 5l0 2"></path><path d="M15 11l0 2"></path><path d="M15 17l0 2"></path><path d="M5 5h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-3a2 2 0 0 0 0 -4v-3a2 2 0 0 1 2 -2"></path></svg> Tickets from $28</a>
+</div>
+</div>
+</article>
+</li>
+<li data-reveal="">
+<article class="venue">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo--warm" decoding="async" height="1067" loading="lazy" src="assets/img/scene-diner.jpg" width="1600"/>
+<p class="show-date"><span class="show-day">23</span><span class="show-month">Jan</span></p>
+<div class="venue-body">
+<h3 class="show-city">Brooklyn, NY</h3>
+<p class="show-venue"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"></path><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0"></path></svg> Greenpoint Foundry <span class="dot"></span> Doors 9:00 p.m.</p>
+<p>The Season Finale, with a 911 dispatcher and a guest we cannot name yet.</p>
+<div class="show-action">
+<span class="badge badge--quiet">Sold out</span>
+<a class="btn btn-secondary btn-sm" href="#waitlist">Join the waitlist</a>
+</div>
+</div>
+</article>
+</li>
+</ul>
+</div>
+</section>
+<section aria-labelledby="how-live-title" class="section section--raised" data-section="steps-live">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">What to expect</p>
+<h2 class="h2" id="how-live-title">A night at Night Shift <em class="hl-word">live</em>.</h2>
+</div>
+<ol class="how-live">
+<li data-reveal=""><strong>9:00 p.m.</strong><p>Doors open. The bar opens. We play the best listener voicemails of the season.</p></li>
+<li data-reveal=""><strong>9:45 p.m.</strong><p>The interview: one local night worker, live on stage, for about an hour.</p></li>
+<li data-reveal=""><strong>10:50 p.m.</strong><p>Your questions for the guest. Bring a good one.</p></li>
+<li data-reveal=""><strong>Later</strong><p>The recording becomes a bonus episode for everyone, two weeks after the show.</p></li>
+</ol>
+</div>
+</section>
+<section aria-labelledby="venue-title" class="section" data-section="feature-split-venue">
+<div class="container split-grid">
+<div class="media" data-reveal="">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo photo--wide photo--warm" decoding="async" height="1067" loading="lazy" src="assets/img/scene-venue-2.jpg" width="1600"/>
+</div>
+<div data-reveal="">
+<p class="eyebrow">Book us</p>
+<h2 class="h2" id="venue-title">Want Night Shift in your <em class="hl-word">city</em>?</h2>
+<p class="lede">We are booking spring 2027. Venues, festivals and universities can write to us. Tell us about your room and the night workers in your town.</p>
+<div class="actions"><a class="btn btn-secondary" href="contact.html">Contact us</a></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="waitlist-title" class="cta-band tone-accent" data-section="forms-waitlist" id="waitlist">
+<div class="container cta-inner">
+<div>
+<p class="eyebrow">Tickets and waitlist</p>
+<h2 class="h2" id="waitlist-title">Save me a seat.</h2>
+<p class="lede">Leave your email and pick a city. We send tickets and waitlist places in the order we get them. Members get 48 hours of presale first.</p>
+</div>
+<form action="#" class="form-card tone-day" data-success="You are on the list. We will email you when your seats are ready." method="post" novalidate="" onsubmit="event.preventDefault(); event.stopImmediatePropagation(); this.querySelector('[data-preview-status]').textContent='Preview only. No information was sent.'; return false;">
+<div class="form-grid">
+<div class="field">
+<label class="field-label" for="wait-city">City</label>
+<select class="select" id="wait-city" name="city" required="">
+<option value="">Choose a city</option>
+<option>Portland, OR, Nov 14</option><option>Chicago, IL, Dec 05</option><option>Brooklyn, NY, Jan 23</option>
+</select>
+</div>
+<div class="field">
+<label class="field-label" for="wait-email">Email</label>
+<input autocomplete="email" class="input" id="wait-email" name="email" required="" type="email"/>
+</div>
+<div class="field">
+<label class="field-label" for="wait-seats">Seats</label>
+<select class="select" id="wait-seats" name="seats">
+<option>1</option><option selected="">2</option><option>3</option><option>4</option>
+</select>
+</div>
+<button class="btn btn-ink btn-block" type="submit">Join the list</button>
+</div>
+<p class="form-status" data-form-status="" hidden="" role="status"></p>
+<p data-preview-status="" role="status">Preview only — submission is not connected.</p></form>
+</div>
+</section>
+</main>
+<footer class="site-footer" data-section="footer-main">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a aria-label="Night Shift, home" class="brand" href="index.html">
+<svg aria-hidden="true" class="brand-mark" focusable="false" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 9.3 11.4A7.5 7.5 0 0 1 12.7 2.5z" fill="currentColor"></path></svg>
+<span>Night Shift</span>
+</a>
+<p class="footer-blurb">A weekly interview show about the people who work while the city sleeps. Made in a small room, late, by two people who used to work nights too.</p>
+<ul aria-label="Follow the show" class="socials">
+<li><a aria-label="RSS feed" href="#subscribe"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 11a9 9 0 0 1 9 9"></path></svg></a></li>
+<li><a aria-label="Email us" href="contact.html"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10"></path><path d="M3 7l9 6l9 -6"></path></svg></a></li>
+<li><a aria-label="Listener line" href="contact.html#pitch"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"></path></svg></a></li>
+<li><a aria-label="All episodes" href="episodes.html"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 5a3 3 0 0 1 3 -3a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3a3 3 0 0 1 -3 -3l0 -5"></path><path d="M5 10a7 7 0 0 0 14 0"></path><path d="M8 21l8 0"></path><path d="M12 17l0 4"></path></svg></a></li>
+</ul>
+</div>
+<nav aria-label="Show" class="footer-col">
+<h2>Show</h2>
+<ul>
+<li><a href="episodes.html">All episodes</a></li>
+<li><a href="episode.html">Latest episode</a></li>
+<li><a href="about.html">About the show</a></li>
+<li><a href="live.html">Live shows</a></li>
+</ul>
+</nav>
+<nav aria-label="Support" class="footer-col">
+<h2>Support</h2>
+<ul>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="membership.html#gift">Gift a membership</a></li>
+<li><a href="advertise.html">Advertise</a></li>
+<li><a href="contact.html#pitch">Pitch a story</a></li>
+</ul>
+</nav>
+<nav aria-label="More" class="footer-col">
+<h2>More</h2>
+<ul>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="footer-col footer-news">
+<h2>The Dispatch</h2>
+<p>The new episode and one story that did not make the cut, every Thursday.</p>
+<form action="#" class="inline-form footer-form" method="post" novalidate="" onsubmit="event.preventDefault(); event.stopImmediatePropagation(); this.querySelector('[data-preview-status]').textContent='Preview only. No information was sent.'; return false;">
+<div class="field">
+<label class="visually-hidden" for="footer-email">Email address</label>
+<div class="input-row">
+<input autocomplete="email" class="input" id="footer-email" name="email" placeholder="you@example.com" required="" type="email"/>
+<button aria-label="Subscribe" class="btn btn-primary" type="submit"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l14 0"></path><path d="M13 18l6 -6"></path><path d="M13 6l6 6"></path></svg></button>
+</div>
+</div>
+<p class="form-status" data-form-status="" hidden="" role="status"></p>
+<p data-preview-status="" role="status">Preview only — submission is not connected.</p></form>
+</div>
+</div>
+<div class="footer-legal">
+<p>© 2026 Night Shift Media. Illustrative podcast concept; sample audio and editorial content.</p>
+<ul>
+<li><a href="privacy.html">Privacy</a></li>
+<li><a href="terms.html">Terms</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<div class="mini-player" data-mini-player="" hidden="">
+<div aria-hidden="true" class="tile tile--micro tile--tangerine" data-mini-tile=""><span class="tile-ep">Ep.</span><span class="tile-num" data-mini-num="">047</span></div>
+<div class="mini-info">
+<p class="mini-kicker" data-mini-kicker="">Now playing</p>
+<p class="mini-title"><a data-mini-title="" href="episode.html">Night Shift</a></p>
+</div>
+<div class="mini-controls">
+<button aria-label="Back 15 seconds" class="ctl ctl-skip" data-mini-skip="-15" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M8 20h2a1 1 0 0 0 1 -1v-1a1 1 0 0 0 -1 -1h-2v-3h3"></path><path d="M15 18a6 6 0 1 0 0 -12h-11"></path><path d="M5 14v6"></path><path d="M7 9l-3 -3l3 -3"></path></svg></button>
+<button aria-label="Play" aria-pressed="false" class="ctl ctl-play" data-mini-toggle="" type="button"><svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg></button>
+<button aria-label="Forward 15 seconds" class="ctl ctl-skip" data-mini-skip="15" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M17 9l3 -3l-3 -3"></path><path d="M9 18a6 6 0 1 1 0 -12h11"></path><path d="M16 20h2a1 1 0 0 0 1 -1v-1a1 1 0 0 0 -1 -1h-2v-3h3"></path><path d="M13 14v6"></path></svg></button>
+<button aria-label="Close the player" class="ctl mini-close" data-mini-close="" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6l-12 12"></path><path d="M6 6l12 12"></path></svg></button>
+</div>
+<div class="mini-bar">
+<span data-mini-current="">0:00</span>
+<div aria-label="Position in episode" aria-valuemax="0" aria-valuemin="0" aria-valuenow="0" aria-valuetext="0:00" class="mini-track" data-mini-track="" role="slider" tabindex="0"></div>
+<span data-mini-total="">0:00</span>
+</div>
+</div>
+<script defer="" src="assets/js/app.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>About | Night Shift</title>
+<meta content="How Night Shift is made: two hosts, a small crew, and a microphone that goes wherever the night shift is." name="description"/>
+<meta content="#110d14" name="theme-color"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/css/style.min.css" rel="stylesheet"/>
+<script>
+    /* Runs before the page draws: marks that scripts work, and applies the
+       saved theme so there is no flash. Storage can be blocked (for example
+       inside a frame), so every read is wrapped. */
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      try {
+        if (localStorage.getItem("nightshift-theme") === "day") root.setAttribute("data-theme", "day");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="page-about">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header="">
+<div class="container header-inner">
+<a aria-label="Night Shift, home" class="brand" href="index.html">
+<svg aria-hidden="true" class="brand-mark" focusable="false" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 9.3 11.4A7.5 7.5 0 0 1 12.7 2.5z" fill="currentColor"></path></svg>
+<span>Night Shift</span>
+</a>
+<div class="header-tools">
+<button aria-label="Day theme" aria-pressed="false" class="theme-toggle" data-theme-toggle="" type="button">
+<svg aria-hidden="true" class="ic ic-moon" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008"></path></svg><svg aria-hidden="true" class="ic ic-sun" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"></path><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"></path></svg>
+</button>
+<a class="btn btn-primary btn-sm header-cta" href="membership.html">Subscribe free</a>
+</div>
+<input aria-controls="site-nav" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="checkbox"/>
+<label class="nav-toggle-btn" for="nav-toggle">
+<svg aria-hidden="true" class="ic ic-open" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 6l16 0"></path><path d="M4 12l16 0"></path><path d="M4 18l16 0"></path></svg><svg aria-hidden="true" class="ic ic-close" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6l-12 12"></path><path d="M6 6l12 12"></path></svg>
+</label>
+<nav aria-label="Main" class="site-nav" id="site-nav">
+<ul class="nav-list">
+<li><a href="episodes.html">Episodes</a></li>
+<li><a aria-current="page" href="about.html">About</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="live.html">Live shows</a></li>
+<li><a href="advertise.html">Advertise</a></li>
+<li class="pages-item">
+<details class="pages-menu" data-dropdown="">
+<summary>Pages <svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 9l6 6l6 -6"></path></svg></summary>
+<div class="pages-panel">
+<div>
+<h2>Show home</h2>
+<ul>
+<li><a href="index.html">Show home<span>One weekly show</span></a></li>
+</ul>
+</div>
+<div>
+<h2>Inner pages</h2>
+<ul>
+<li><a href="episode.html">Episode</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="404.html">404 page</a></li>
+</ul>
+</div>
+</div>
+</details>
+</li>
+</ul>
+<div class="nav-pages">
+<div>
+<h2>Show home</h2>
+<ul>
+<li><a href="index.html">Show home</a></li>
+</ul>
+</div>
+<div>
+<h2>Inner pages</h2>
+<ul>
+<li><a href="episode.html">Episode</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="404.html">404 page</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</header>
+<p role="note" style="text-align:center;margin:0;padding:.65rem 1rem;font-size:.875rem;background:#272727;color:#fff">Podcast website concept · fictional editorial content, sample audio, illustrative artwork and membership examples.</p><main id="main">
+<section aria-labelledby="page-title" class="page-hero" data-section="hero-page">
+<div aria-hidden="true" class="hero-glow"></div>
+<div class="container">
+<div class="page-hero-inner">
+<ol aria-label="Breadcrumb" class="crumbs">
+<li><a href="index.html">Home</a></li>
+<li aria-current="page">About</li>
+</ol>
+<p class="eyebrow">About the show</p>
+<h1 class="h1" id="page-title">Made at night, by people who used to <em class="hl-word">work</em> nights.</h1>
+<p class="lede">Night Shift started in 2023 with one recorder, one borrowed car, and a list of people we had met on the late shift. Forty-seven episodes later, the rule is the same: one guest, one night, start to finish.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="story-title" class="section" data-section="feature-split-story">
+<div class="container split-grid">
+<div class="media" data-reveal="">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo photo--wide photo--warm" decoding="async" height="1067" loading="lazy" src="assets/img/scene-recorder.jpg" width="1600"/>
+<p class="photo-caption"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 5a3 3 0 0 1 3 -3a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3a3 3 0 0 1 -3 -3l0 -5"></path><path d="M5 10a7 7 0 0 0 14 0"></path><path d="M8 21l8 0"></path><path d="M12 17l0 4"></path></svg> The field kit: two microphones, one recorder, a lot of batteries.</p>
+</div>
+<div data-reveal="">
+<p class="eyebrow">Our story</p>
+<h2 class="h2" id="story-title">The best stories never made the <em class="hl-word">morning</em> paper.</h2>
+<div class="prose">
+<p>Obi and Teo met in 2017 on the overnight desk of a city newsroom. Between deadlines, they listened to the scanner, answered the phones, and talked to the people who called in at three in the morning: drivers, nurses, cleaners, cooks.</p>
+<p>Those conversations were better than most of what went to print. So in 2023, they borrowed a recorder and asked a baker if they could spend a night in his kitchen. That was episode 1.</p>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="hosts-title" class="section" data-section="team-hosts" id="hosts">
+<div class="container split-grid">
+<div data-reveal="">
+<p class="eyebrow">Meet the hosts</p>
+<h2 class="h2" id="hosts-title">Two people who have worked the <em class="hl-word">late</em> desk themselves.</h2>
+<p class="lede">Obi and Teo met on the overnight shift at a city newsroom in 2017. They started Night Shift because the best stories they heard never made the morning paper.</p>
+<ul class="host-list">
+<li>
+<h3 class="host-name">Obi Adeyemi</h3>
+<p class="host-role">Host and producer</p>
+<p>Six years on the 11-to-7 news desk, then a decade making radio documentaries. Obi asks the first question and usually the last.</p>
+</li>
+<li>
+<h3 class="host-name">Teo Lindqvist</h3>
+<p class="host-role">Host and sound designer</p>
+<p>A former overnight dispatcher who became an audio engineer. Teo records every location himself and mixes each episode with the lights off.</p>
+</li>
+</ul>
+</div>
+<div class="hosts-media" data-reveal="">
+<figure class="host-card">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo photo--warm" decoding="async" height="1200" loading="lazy" src="assets/img/host-obi.jpg" width="960"/>
+<figcaption><strong>Obi Adeyemi</strong><span>Host and producer</span></figcaption>
+</figure>
+<figure class="host-card host-card--offset">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo photo--warm" decoding="async" height="1200" loading="lazy" src="assets/img/host-teo.jpg" width="960"/>
+<figcaption><strong>Teo Lindqvist</strong><span>Host and sound designer</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section aria-labelledby="locations-title" class="section section--raised" data-section="feature-locations">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">On location</p>
+<h2 class="h2" id="locations-title">We go where the <em class="hl-word">shift</em> is.</h2>
+<p class="lede">Every episode is recorded where the guest works. Here are four of this season's rooms.</p>
+</div>
+<ul class="location-strip">
+<li data-reveal=""><figure><img alt="Abstract editorial illustration for the podcast concept" class="" decoding="async" height="1067" loading="lazy" src="assets/img/scene-bakery.jpg" width="1600"/><figcaption><strong>The bakery</strong>Episode 46, 2 a.m.</figcaption></figure></li>
+<li data-reveal=""><figure><img alt="Abstract editorial illustration for the podcast concept" class="" decoding="async" height="1067" loading="lazy" src="assets/img/scene-tower.jpg" width="1600"/><figcaption><strong>The airport</strong>Episode 45, 1 a.m.</figcaption></figure></li>
+<li data-reveal=""><figure><img alt="Abstract editorial illustration for the podcast concept" class="" decoding="async" height="1067" loading="lazy" src="assets/img/scene-hospital.jpg" width="1600"/><figcaption><strong>The ward</strong>Episode 44, 4 a.m.</figcaption></figure></li>
+<li data-reveal=""><figure><img alt="Abstract editorial illustration for the podcast concept" class="" decoding="async" height="1067" loading="lazy" src="assets/img/scene-harbor.jpg" width="1600"/><figcaption><strong>The harbor</strong>Episode 43, 11 p.m.</figcaption></figure></li>
+</ul>
+</div>
+</section>
+<section aria-labelledby="timeline-title" class="section" data-section="content-timeline">
+<div class="container split-grid split-grid--wide-copy">
+<div>
+<p class="eyebrow">Timeline</p>
+<h2 class="h2" id="timeline-title">Four seasons, one <em class="hl-word">rule</em>.</h2>
+<p class="lede">The show has grown. The way we make it has not.</p>
+</div>
+<ol class="timeline">
+<li data-reveal=""><span class="timeline-year">2023</span><div><h3>Season 1: the bakery</h3><p>Ten episodes, recorded on one borrowed recorder. The first one reached 900 listeners.</p></div></li>
+<li data-reveal=""><span class="timeline-year">2024</span><div><h3>Season 2: listeners pay the bills</h3><p>Membership starts. Two hundred members pay for a second microphone and the first transcripts.</p></div></li>
+<li data-reveal=""><span class="timeline-year">2025</span><div><h3>Season 3: on the road</h3><p>Our first live shows, in three cities. The crew grows to six.</p></div></li>
+<li data-reveal=""><span class="timeline-year">2026</span><div><h3>Season 4: 2.4 million downloads</h3><p>Listeners in 118 countries, and our first limited series, Harbor Lights.</p></div></li>
+</ol>
+</div>
+</section>
+<section aria-labelledby="crew-title" class="section section--raised" data-section="team-crew">
+<div class="container">
+<div class="section-head section-head--split">
+<div>
+<p class="eyebrow">The crew</p>
+<h2 class="h2" id="crew-title">Four more people stay <em class="hl-word">up</em> late.</h2>
+</div>
+<p class="section-note">The full team is eleven people.</p>
+</div>
+<ul class="people-grid">
+<li class="person" data-reveal="">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo--warm" decoding="async" height="800" loading="lazy" src="assets/img/crew-01.jpg" width="640"/>
+<h3>Henrik Dahl</h3>
+<p>Executive producer</p>
+</li>
+<li class="person" data-reveal="">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo--warm" decoding="async" height="800" loading="lazy" src="assets/img/crew-02.jpg" width="640"/>
+<h3>Rafael Costa</h3>
+<p>Story editor</p>
+</li>
+<li class="person" data-reveal="">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo--warm" decoding="async" height="800" loading="lazy" src="assets/img/crew-03.jpg" width="640"/>
+<h3>Jun Park</h3>
+<p>Researcher</p>
+</li>
+<li class="person" data-reveal="">
+<img alt="Abstract editorial illustration for the podcast concept" class="photo--warm" decoding="async" height="800" loading="lazy" src="assets/img/crew-04.jpg" width="640"/>
+<h3>Ade Bankole</h3>
+<p>Mix engineer</p>
+</li>
+</ul>
+</div>
+</section>
+<section aria-labelledby="values-title" class="section" data-section="feature-values">
+<div class="container">
+<div class="section-head section-head--center">
+<p class="eyebrow">How we work</p>
+<h2 class="h2" id="values-title">Three promises to every <em class="hl-word">guest</em>.</h2>
+</div>
+<ul class="values">
+<li class="value" data-reveal=""><span class="feature-icon"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path><path d="M12 7v5l3 3"></path></svg></span><h3>We stay the whole shift</h3><p>We arrive when you clock in and leave when you clock out. Nothing is staged, and nothing is rushed.</p></li>
+<li class="value" data-reveal=""><span class="feature-icon"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 10a7 7 0 1 1 13 3.6a10 10 0 0 1 -2 2a8 8 0 0 0 -2 3a4.5 4.5 0 0 1 -6.8 1.4"></path><path d="M10 10a3 3 0 1 1 5 2.2"></path></svg></span><h3>You hear it first</h3><p>Every guest hears their episode before it comes out, and can ask us to remove anything.</p></li>
+<li class="value" data-reveal=""><span class="feature-icon"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"></path><path d="M14.8 9a2 2 0 0 0 -1.8 -1h-2a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4h-2a2 2 0 0 1 -1.8 -1"></path><path d="M12 7v10"></path></svg></span><h3>Guests are paid</h3><p>Every guest is paid for their time, at the same rate, out of membership money.</p></li>
+</ul>
+</div>
+</section>
+<section aria-labelledby="heard-title" class="heard" data-section="logos-heard-on">
+<div class="container heard-inner">
+<h2 class="heard-title" id="heard-title">Night Shift in the press</h2>
+<ul class="wordmarks">
+<li class="wm wm-ledger">City stories</li>
+<li class="wm wm-knox">Knox <span class="wm-box">91.3</span></li>
+<li class="wm wm-metro">Night work</li>
+<li class="wm wm-nocturne">Audio essays</li>
+<li class="wm wm-harbor">harbor<span class="wm-dot">·</span>fm</li>
+<li class="wm wm-opr"><span class="wm-box wm-box-solid">OPR</span> Overnight Public Radio</li>
+</ul>
+</div>
+</section>
+<section aria-labelledby="cta-title" class="cta-band tone-accent" data-section="cta-newsletter" id="subscribe">
+<div class="container cta-inner">
+<div>
+<p class="eyebrow">The Dispatch <span class="dot"></span> Free, weekly</p>
+<h2 class="h2" id="cta-title">Clock in with us.</h2>
+<p class="lede">One email every Thursday: the new episode, the transcript, and one thing we heard that did not make the cut. Subscribing to the show is free, always.</p>
+</div>
+<div>
+<form action="#" class="inline-form" method="post" novalidate="" onsubmit="event.preventDefault(); event.stopImmediatePropagation(); this.querySelector('[data-preview-status]').textContent='Preview only. No information was sent.'; return false;">
+<div class="field">
+<label class="visually-hidden" for="cta-email">Email address</label>
+<div class="input-row">
+<input aria-describedby="cta-email-hint" autocomplete="email" class="input" id="cta-email" name="email" placeholder="you@example.com" required="" type="email"/>
+<button class="btn btn-ink" type="submit">Subscribe free</button>
+</div>
+</div>
+<p class="form-hint" id="cta-email-hint">No spam, no ads. Unsubscribe in one click.</p>
+<p class="form-status" data-form-status="" hidden="" role="status"></p>
+<p data-preview-status="" role="status">Preview only — submission is not connected.</p></form>
+<p class="cta-alt">Or <a href="episode.html">listen to the latest episode</a> right now.</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer" data-section="footer-main">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a aria-label="Night Shift, home" class="brand" href="index.html">
+<svg aria-hidden="true" class="brand-mark" focusable="false" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 9.3 11.4A7.5 7.5 0 0 1 12.7 2.5z" fill="currentColor"></path></svg>
+<span>Night Shift</span>
+</a>
+<p class="footer-blurb">A weekly interview show about the people who work while the city sleeps. Made in a small room, late, by two people who used to work nights too.</p>
+<ul aria-label="Follow the show" class="socials">
+<li><a aria-label="RSS feed" href="#subscribe"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 11a9 9 0 0 1 9 9"></path></svg></a></li>
+<li><a aria-label="Email us" href="contact.html"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10"></path><path d="M3 7l9 6l9 -6"></path></svg></a></li>
+<li><a aria-label="Listener line" href="contact.html#pitch"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"></path></svg></a></li>
+<li><a aria-label="All episodes" href="episodes.html"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 5a3 3 0 0 1 3 -3a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3a3 3 0 0 1 -3 -3l0 -5"></path><path d="M5 10a7 7 0 0 0 14 0"></path><path d="M8 21l8 0"></path><path d="M12 17l0 4"></path></svg></a></li>
+</ul>
+</div>
+<nav aria-label="Show" class="footer-col">
+<h2>Show</h2>
+<ul>
+<li><a href="episodes.html">All episodes</a></li>
+<li><a href="episode.html">Latest episode</a></li>
+<li><a href="about.html">About the show</a></li>
+<li><a href="live.html">Live shows</a></li>
+</ul>
+</nav>
+<nav aria-label="Support" class="footer-col">
+<h2>Support</h2>
+<ul>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="membership.html#gift">Gift a membership</a></li>
+<li><a href="advertise.html">Advertise</a></li>
+<li><a href="contact.html#pitch">Pitch a story</a></li>
+</ul>
+</nav>
+<nav aria-label="More" class="footer-col">
+<h2>More</h2>
+<ul>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="footer-col footer-news">
+<h2>The Dispatch</h2>
+<p>The new episode and one story that did not make the cut, every Thursday.</p>
+<form action="#" class="inline-form footer-form" method="post" novalidate="" onsubmit="event.preventDefault(); event.stopImmediatePropagation(); this.querySelector('[data-preview-status]').textContent='Preview only. No information was sent.'; return false;">
+<div class="field">
+<label class="visually-hidden" for="footer-email">Email address</label>
+<div class="input-row">
+<input autocomplete="email" class="input" id="footer-email" name="email" placeholder="you@example.com" required="" type="email"/>
+<button aria-label="Subscribe" class="btn btn-primary" type="submit"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l14 0"></path><path d="M13 18l6 -6"></path><path d="M13 6l6 6"></path></svg></button>
+</div>
+</div>
+<p class="form-status" data-form-status="" hidden="" role="status"></p>
+<p data-preview-status="" role="status">Preview only — submission is not connected.</p></form>
+</div>
+</div>
+<div class="footer-legal">
+<p>© 2026 Night Shift Media. Illustrative podcast concept; sample audio and editorial content.</p>
+<ul>
+<li><a href="privacy.html">Privacy</a></li>
+<li><a href="terms.html">Terms</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<div class="mini-player" data-mini-player="" hidden="">
+<div aria-hidden="true" class="tile tile--micro tile--tangerine" data-mini-tile=""><span class="tile-ep">Ep.</span><span class="tile-num" data-mini-num="">047</span></div>
+<div class="mini-info">
+<p class="mini-kicker" data-mini-kicker="">Now playing</p>
+<p class="mini-title"><a data-mini-title="" href="episode.html">Night Shift</a></p>
+</div>
+<div class="mini-controls">
+<button aria-label="Back 15 seconds" class="ctl ctl-skip" data-mini-skip="-15" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M8 20h2a1 1 0 0 0 1 -1v-1a1 1 0 0 0 -1 -1h-2v-3h3"></path><path d="M15 18a6 6 0 1 0 0 -12h-11"></path><path d="M5 14v6"></path><path d="M7 9l-3 -3l3 -3"></path></svg></button>
+<button aria-label="Play" aria-pressed="false" class="ctl ctl-play" data-mini-toggle="" type="button"><svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg></button>
+<button aria-label="Forward 15 seconds" class="ctl ctl-skip" data-mini-skip="15" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M17 9l3 -3l-3 -3"></path><path d="M9 18a6 6 0 1 1 0 -12h11"></path><path d="M16 20h2a1 1 0 0 0 1 -1v-1a1 1 0 0 0 -1 -1h-2v-3h3"></path><path d="M13 14v6"></path></svg></button>
+<button aria-label="Close the player" class="ctl mini-close" data-mini-close="" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6l-12 12"></path><path d="M6 6l12 12"></path></svg></button>
+</div>
+<div class="mini-bar">
+<span data-mini-current="">0:00</span>
+<div aria-label="Position in episode" aria-valuemax="0" aria-valuemin="0" aria-valuenow="0" aria-valuetext="0:00" class="mini-track" data-mini-track="" role="slider" tabindex="0"></div>
+<span data-mini-total="">0:00</span>
+</div>
+</div>
+<script defer="" src="assets/js/app.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Episodes | Night Shift</title>
+<meta content="Every Night Shift episode from seasons 3 and 4. Filter by season or topic, or search by title and guest." name="description"/>
+<meta content="#110d14" name="theme-color"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/css/style.min.css" rel="stylesheet"/>
+<script>
+    /* Runs before the page draws: marks that scripts work, and applies the
+       saved theme so there is no flash. Storage can be blocked (for example
+       inside a frame), so every read is wrapped. */
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      try {
+        if (localStorage.getItem("nightshift-theme") === "day") root.setAttribute("data-theme", "day");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="page-episodes">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header="">
+<div class="container header-inner">
+<a aria-label="Night Shift, home" class="brand" href="index.html">
+<svg aria-hidden="true" class="brand-mark" focusable="false" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 9.3 11.4A7.5 7.5 0 0 1 12.7 2.5z" fill="currentColor"></path></svg>
+<span>Night Shift</span>
+</a>
+<div class="header-tools">
+<button aria-label="Day theme" aria-pressed="false" class="theme-toggle" data-theme-toggle="" type="button">
+<svg aria-hidden="true" class="ic ic-moon" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008"></path></svg><svg aria-hidden="true" class="ic ic-sun" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"></path><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"></path></svg>
+</button>
+<a class="btn btn-primary btn-sm header-cta" href="membership.html">Subscribe free</a>
+</div>
+<input aria-controls="site-nav" aria-label="Menu" class="nav-toggle" id="nav-toggle" type="checkbox"/>
+<label class="nav-toggle-btn" for="nav-toggle">
+<svg aria-hidden="true" class="ic ic-open" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 6l16 0"></path><path d="M4 12l16 0"></path><path d="M4 18l16 0"></path></svg><svg aria-hidden="true" class="ic ic-close" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6l-12 12"></path><path d="M6 6l12 12"></path></svg>
+</label>
+<nav aria-label="Main" class="site-nav" id="site-nav">
+<ul class="nav-list">
+<li><a aria-current="page" href="episodes.html">Episodes</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="live.html">Live shows</a></li>
+<li><a href="advertise.html">Advertise</a></li>
+<li class="pages-item">
+<details class="pages-menu" data-dropdown="">
+<summary>Pages <svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M6 9l6 6l6 -6"></path></svg></summary>
+<div class="pages-panel">
+<div>
+<h2>Show home</h2>
+<ul>
+<li><a href="index.html">Show home<span>One weekly show</span></a></li>
+</ul>
+</div>
+<div>
+<h2>Inner pages</h2>
+<ul>
+<li><a href="episode.html">Episode</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="404.html">404 page</a></li>
+</ul>
+</div>
+</div>
+</details>
+</li>
+</ul>
+<div class="nav-pages">
+<div>
+<h2>Show home</h2>
+<ul>
+<li><a href="index.html">Show home</a></li>
+</ul>
+</div>
+<div>
+<h2>Inner pages</h2>
+<ul>
+<li><a href="episode.html">Episode</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="404.html">404 page</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</header>
+<p role="note" style="text-align:center;margin:0;padding:.65rem 1rem;font-size:.875rem;background:#272727;color:#fff">Podcast website concept · fictional editorial content, sample audio, illustrative artwork and membership examples.</p><main id="main">
+<section aria-labelledby="page-title" class="page-hero" data-section="hero-page">
+<div aria-hidden="true" class="hero-glow"></div>
+<div class="container">
+<div class="page-hero-inner">
+<ol aria-label="Breadcrumb" class="crumbs">
+<li><a href="index.html">Home</a></li>
+<li aria-current="page">Episodes</li>
+</ol>
+<p class="eyebrow">The archive</p>
+<h1 class="h1" id="page-title">Every <em class="hl-word">shift</em>, in one place.</h1>
+<p class="lede">Seasons 3 and 4: twenty-four nights with the people who keep a city running after dark. Filter by season or topic, or search for a guest.</p>
+</div>
+</div>
+</section>
+<section aria-label="Episode archive" class="section" data-section="episodes-archive">
+<div class="container" data-archive="" data-page-size="9">
+<div class="archive-tools">
+<form action="#" class="archive-row" role="search">
+<label class="archive-label" for="archive-search">Search</label>
+<div class="search-field">
+<svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"></path><path d="M21 21l-6 -6"></path></svg>
+<input autocomplete="off" class="input" data-archive-search="" id="archive-search" placeholder="Title, guest or job" type="search"/>
+</div>
+</form>
+<div aria-label="Season" class="archive-row" role="group">
+<p class="archive-label">Season</p>
+<ul class="pill-list">
+<li><button aria-pressed="true" class="pill" data-filter="season" data-value="all" type="button">All</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="season" data-value="4" type="button">Season 4</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="season" data-value="3" type="button">Season 3</button></li>
+</ul>
+</div>
+<div aria-label="Topic" class="archive-row" role="group">
+<p class="archive-label">Topic</p>
+<ul class="pill-list">
+<li><button aria-pressed="true" class="pill" data-filter="topic" data-value="all" type="button">All topics</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="topic" data-value="transit" type="button">Transit</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="topic" data-value="food" type="button">Food</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="topic" data-value="health" type="button">Health</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="topic" data-value="sea" type="button">Harbor and sea</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="topic" data-value="air" type="button">Air</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="topic" data-value="media" type="button">Radio and news</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="topic" data-value="city" type="button">City</button></li>
+<li><button aria-pressed="false" class="pill" data-filter="topic" data-value="safety" type="button">Safety</button></li>
+</ul>
+</div>
+<div class="archive-status">
+<p aria-live="polite" data-archive-count="">Showing all 24 episodes</p>
+<button class="archive-reset" data-archive-reset="" type="button">Clear filters</button>
+</div>
+</div>
+<ul class="episode-grid">
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="the last bus on route 12 dennis okafor overnight bus operator" data-season="4" data-topic="transit">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--tangerine">
+<span class="tile-ep">Ep. 47 <span class="dot"></span> S4</span>
+<span class="tile-title">The Last Bus on Route 12</span>
+<span class="tile-num">047</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 47, The Last Bus on Route 12" aria-pressed="false" class="tile-play" data-duration="2892" data-guest="Dennis Okafor" data-play="47" data-src="assets/audio/night-shift-sample.mp3" data-tile="tangerine" data-title="The Last Bus on Route 12" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 047</span><span class="dot"></span><span>48 min</span><span class="dot"></span><time datetime="2026-10-22">Oct 22</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">The Last Bus on Route 12</a></h2>
+<p class="episode-guest">with Dennis Okafor, overnight bus operator</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="proof at 3 a.m. tomasz wierzbicki third-generation baker" data-season="4" data-topic="food">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--rust">
+<span class="tile-ep">Ep. 46 <span class="dot"></span> S4</span>
+<span class="tile-title">Proof at 3 a.m.</span>
+<span class="tile-num">046</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 46, Proof at 3 a.m." aria-pressed="false" class="tile-play" data-duration="2466" data-guest="Tomasz Wierzbicki" data-play="46" data-src="assets/audio/night-shift-sample.mp3" data-tile="rust" data-title="Proof at 3 a.m." data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 046</span><span class="dot"></span><span>41 min</span><span class="dot"></span><time datetime="2026-10-15">Oct 15</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Proof at 3 a.m.</a></h2>
+<p class="episode-guest">with Tomasz Wierzbicki, third-generation baker</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="cleared for the approach priya raman overnight air traffic controller" data-season="4" data-topic="air">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--plum">
+<span class="tile-ep">Ep. 45 <span class="dot"></span> S4</span>
+<span class="tile-title">Cleared for the Approach</span>
+<span class="tile-num">045</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 45, Cleared for the Approach" aria-pressed="false" class="tile-play" data-duration="3120" data-guest="Priya Raman" data-play="45" data-src="assets/audio/night-shift-sample.mp3" data-tile="plum" data-title="Cleared for the Approach" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 045</span><span class="dot"></span><span>52 min</span><span class="dot"></span><time datetime="2026-10-08">Oct 8</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Cleared for the Approach</a></h2>
+<p class="episode-guest">with Priya Raman, overnight air traffic controller</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="thirty beds, one nurse caleb mensah emergency room charge nurse" data-season="4" data-topic="health">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--amber">
+<span class="tile-ep">Ep. 44 <span class="dot"></span> S4</span>
+<span class="tile-title">Thirty Beds, One Nurse</span>
+<span class="tile-num">044</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 44, Thirty Beds, One Nurse" aria-pressed="false" class="tile-play" data-duration="3300" data-guest="Caleb Mensah" data-play="44" data-src="assets/audio/night-shift-sample.mp3" data-tile="amber" data-title="Thirty Beds, One Nurse" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 044</span><span class="dot"></span><span>55 min</span><span class="dot"></span><time datetime="2026-10-01">Oct 1</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Thirty Beds, One Nurse</a></h2>
+<p class="episode-guest">with Caleb Mensah, emergency room charge nurse</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="bringing the ship in anders halvorsen harbor pilot" data-season="4" data-topic="sea">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--cocoa">
+<span class="tile-ep">Ep. 43 <span class="dot"></span> S4</span>
+<span class="tile-title">Bringing the Ship In</span>
+<span class="tile-num">043</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 43, Bringing the Ship In" aria-pressed="false" class="tile-play" data-duration="2760" data-guest="Anders Halvorsen" data-play="43" data-src="assets/audio/night-shift-sample.mp3" data-tile="cocoa" data-title="Bringing the Ship In" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 043</span><span class="dot"></span><span>46 min</span><span class="dot"></span><time datetime="2026-09-24">Sep 24</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Bringing the Ship In</a></h2>
+<p class="episode-guest">with Anders Halvorsen, harbor pilot</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="the 2 a.m. request line ray delgado overnight radio host" data-season="4" data-topic="media">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--tangerine">
+<span class="tile-ep">Ep. 42 <span class="dot"></span> S4</span>
+<span class="tile-title">The 2 a.m. Request Line</span>
+<span class="tile-num">042</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 42, The 2 a.m. Request Line" aria-pressed="false" class="tile-play" data-duration="2340" data-guest="Ray Delgado" data-play="42" data-src="assets/audio/night-shift-sample.mp3" data-tile="tangerine" data-title="The 2 a.m. Request Line" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 042</span><span class="dot"></span><span>39 min</span><span class="dot"></span><time datetime="2026-09-17">Sep 17</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">The 2 a.m. Request Line</a></h2>
+<p class="episode-guest">with Ray Delgado, overnight radio host</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="everything closes at midnight except us yuki tanaka 24-hour diner cook" data-season="4" data-topic="food">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--burnt">
+<span class="tile-ep">Ep. 41 <span class="dot"></span> S4</span>
+<span class="tile-title">Everything Closes at Midnight Except Us</span>
+<span class="tile-num">041</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 41, Everything Closes at Midnight Except Us" aria-pressed="false" class="tile-play" data-duration="2640" data-guest="Yuki Tanaka" data-play="41" data-src="assets/audio/night-shift-sample.mp3" data-tile="burnt" data-title="Everything Closes at Midnight Except Us" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 041</span><span class="dot"></span><span>44 min</span><span class="dot"></span><time datetime="2026-09-10">Sep 10</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Everything Closes at Midnight Except Us</a></h2>
+<p class="episode-guest">with Yuki Tanaka, 24-hour diner cook</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="the sound of empty rails marco bellini track maintenance foreman" data-season="4" data-topic="transit">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--plum">
+<span class="tile-ep">Ep. 40 <span class="dot"></span> S4</span>
+<span class="tile-title">The Sound of Empty Rails</span>
+<span class="tile-num">040</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 40, The Sound of Empty Rails" aria-pressed="false" class="tile-play" data-duration="2950" data-guest="Marco Bellini" data-play="40" data-src="assets/audio/night-shift-sample.mp3" data-tile="plum" data-title="The Sound of Empty Rails" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 040</span><span class="dot"></span><span>49 min</span><span class="dot"></span><time datetime="2026-09-03">Sep 3</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">The Sound of Empty Rails</a></h2>
+<p class="episode-guest">with Marco Bellini, track maintenance foreman</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="dispatch grace whitfield 911 dispatcher" data-season="4" data-topic="safety">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--rust">
+<span class="tile-ep">Ep. 39 <span class="dot"></span> S4</span>
+<span class="tile-title">Dispatch</span>
+<span class="tile-num">039</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 39, Dispatch" aria-pressed="false" class="tile-play" data-duration="3480" data-guest="Grace Whitfield" data-play="39" data-src="assets/audio/night-shift-sample.mp3" data-tile="rust" data-title="Dispatch" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 039</span><span class="dot"></span><span>58 min</span><span class="dot"></span><time datetime="2026-08-27">Aug 27</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Dispatch</a></h2>
+<p class="episode-guest">with Grace Whitfield, 911 dispatcher</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="night market samuel osei wholesale fish trader" data-season="4" data-topic="food">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--amber">
+<span class="tile-ep">Ep. 38 <span class="dot"></span> S4</span>
+<span class="tile-title">Night Market</span>
+<span class="tile-num">038</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 38, Night Market" aria-pressed="false" class="tile-play" data-duration="2580" data-guest="Samuel Osei" data-play="38" data-src="assets/audio/night-shift-sample.mp3" data-tile="amber" data-title="Night Market" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 038</span><span class="dot"></span><span>43 min</span><span class="dot"></span><time datetime="2026-08-20">Aug 20</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Night Market</a></h2>
+<p class="episode-guest">with Samuel Osei, wholesale fish trader</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="lights out on level 9 arjun mehta data center technician" data-season="4" data-topic="city">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--cocoa">
+<span class="tile-ep">Ep. 37 <span class="dot"></span> S4</span>
+<span class="tile-title">Lights Out on Level 9</span>
+<span class="tile-num">037</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 37, Lights Out on Level 9" aria-pressed="false" class="tile-play" data-duration="2700" data-guest="Arjun Mehta" data-play="37" data-src="assets/audio/night-shift-sample.mp3" data-tile="cocoa" data-title="Lights Out on Level 9" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 037</span><span class="dot"></span><span>45 min</span><span class="dot"></span><time datetime="2026-08-13">Aug 13</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Lights Out on Level 9</a></h2>
+<p class="episode-guest">with Arjun Mehta, data center technician</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="the snowplow diaries pete lindgren snowplow driver" data-season="4" data-topic="city">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--tangerine">
+<span class="tile-ep">Ep. 36 <span class="dot"></span> S4</span>
+<span class="tile-title">The Snowplow Diaries</span>
+<span class="tile-num">036</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 36, The Snowplow Diaries" aria-pressed="false" class="tile-play" data-duration="2400" data-guest="Pete Lindgren" data-play="36" data-src="assets/audio/night-shift-sample.mp3" data-tile="tangerine" data-title="The Snowplow Diaries" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 036</span><span class="dot"></span><span>40 min</span><span class="dot"></span><time datetime="2026-08-06">Aug 6</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">The Snowplow Diaries</a></h2>
+<p class="episode-guest">with Pete Lindgren, snowplow driver</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="last orders liam byrne bartender" data-season="3" data-topic="food">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--burnt">
+<span class="tile-ep">Ep. 35 <span class="dot"></span> S3</span>
+<span class="tile-title">Last Orders</span>
+<span class="tile-num">035</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 35, Last Orders" aria-pressed="false" class="tile-play" data-duration="2520" data-guest="Liam Byrne" data-play="35" data-src="assets/audio/night-shift-sample.mp3" data-tile="burnt" data-title="Last Orders" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 035</span><span class="dot"></span><span>42 min</span><span class="dot"></span><time datetime="2025-12-18">Dec 18</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Last Orders</a></h2>
+<p class="episode-guest">with Liam Byrne, bartender</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="under the bridge hana novak bridge inspector" data-season="3" data-topic="city">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--plum">
+<span class="tile-ep">Ep. 34 <span class="dot"></span> S3</span>
+<span class="tile-title">Under the Bridge</span>
+<span class="tile-num">034</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 34, Under the Bridge" aria-pressed="false" class="tile-play" data-duration="2880" data-guest="Hana Novak" data-play="34" data-src="assets/audio/night-shift-sample.mp3" data-tile="plum" data-title="Under the Bridge" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 034</span><span class="dot"></span><span>48 min</span><span class="dot"></span><time datetime="2025-12-11">Dec 11</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Under the Bridge</a></h2>
+<p class="episode-guest">with Hana Novak, bridge inspector</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="rounds felix andrade night security guard" data-season="3" data-topic="safety">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--amber">
+<span class="tile-ep">Ep. 33 <span class="dot"></span> S3</span>
+<span class="tile-title">Rounds</span>
+<span class="tile-num">033</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 33, Rounds" aria-pressed="false" class="tile-play" data-duration="2310" data-guest="Felix Andrade" data-play="33" data-src="assets/audio/night-shift-sample.mp3" data-tile="amber" data-title="Rounds" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 033</span><span class="dot"></span><span>39 min</span><span class="dot"></span><time datetime="2025-12-04">Dec 4</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Rounds</a></h2>
+<p class="episode-guest">with Felix Andrade, night security guard</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="night ferry erik solberg ferry captain" data-season="3" data-topic="sea">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--cocoa">
+<span class="tile-ep">Ep. 32 <span class="dot"></span> S3</span>
+<span class="tile-title">Night Ferry</span>
+<span class="tile-num">032</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 32, Night Ferry" aria-pressed="false" class="tile-play" data-duration="2990" data-guest="Erik Solberg" data-play="32" data-src="assets/audio/night-shift-sample.mp3" data-tile="cocoa" data-title="Night Ferry" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 032</span><span class="dot"></span><span>50 min</span><span class="dot"></span><time datetime="2025-11-27">Nov 27</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Night Ferry</a></h2>
+<p class="episode-guest">with Erik Solberg, ferry captain</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="the long haul dwayne harris long-distance truck driver" data-season="3" data-topic="transit">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--rust">
+<span class="tile-ep">Ep. 31 <span class="dot"></span> S3</span>
+<span class="tile-title">The Long Haul</span>
+<span class="tile-num">031</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 31, The Long Haul" aria-pressed="false" class="tile-play" data-duration="3240" data-guest="Dwayne Harris" data-play="31" data-src="assets/audio/night-shift-sample.mp3" data-tile="rust" data-title="The Long Haul" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 031</span><span class="dot"></span><span>54 min</span><span class="dot"></span><time datetime="2025-11-20">Nov 20</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">The Long Haul</a></h2>
+<p class="episode-guest">with Dwayne Harris, long-distance truck driver</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="cold storage ivan petrov warehouse night lead" data-season="3" data-topic="city">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--tangerine">
+<span class="tile-ep">Ep. 30 <span class="dot"></span> S3</span>
+<span class="tile-title">Cold Storage</span>
+<span class="tile-num">030</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 30, Cold Storage" aria-pressed="false" class="tile-play" data-duration="2460" data-guest="Ivan Petrov" data-play="30" data-src="assets/audio/night-shift-sample.mp3" data-tile="tangerine" data-title="Cold Storage" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 030</span><span class="dot"></span><span>41 min</span><span class="dot"></span><time datetime="2025-11-13">Nov 13</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Cold Storage</a></h2>
+<p class="episode-guest">with Ivan Petrov, warehouse night lead</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="the overnight desk nadia farouk newspaper night editor" data-season="3" data-topic="media">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--plum">
+<span class="tile-ep">Ep. 29 <span class="dot"></span> S3</span>
+<span class="tile-title">The Overnight Desk</span>
+<span class="tile-num">029</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 29, The Overnight Desk" aria-pressed="false" class="tile-play" data-duration="2820" data-guest="Nadia Farouk" data-play="29" data-src="assets/audio/night-shift-sample.mp3" data-tile="plum" data-title="The Overnight Desk" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 029</span><span class="dot"></span><span>47 min</span><span class="dot"></span><time datetime="2025-11-06">Nov 6</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">The Overnight Desk</a></h2>
+<p class="episode-guest">with Nadia Farouk, newspaper night editor</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="ward seven oscar nyberg hospital porter" data-season="3" data-topic="health">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--amber">
+<span class="tile-ep">Ep. 28 <span class="dot"></span> S3</span>
+<span class="tile-title">Ward Seven</span>
+<span class="tile-num">028</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 28, Ward Seven" aria-pressed="false" class="tile-play" data-duration="2610" data-guest="Oscar Nyberg" data-play="28" data-src="assets/audio/night-shift-sample.mp3" data-tile="amber" data-title="Ward Seven" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 028</span><span class="dot"></span><span>44 min</span><span class="dot"></span><time datetime="2025-10-30">Oct 30</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Ward Seven</a></h2>
+<p class="episode-guest">with Oscar Nyberg, hospital porter</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="signal tower rahim chowdhury railway signal operator" data-season="3" data-topic="transit">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--cocoa">
+<span class="tile-ep">Ep. 27 <span class="dot"></span> S3</span>
+<span class="tile-title">Signal Tower</span>
+<span class="tile-num">027</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 27, Signal Tower" aria-pressed="false" class="tile-play" data-duration="2730" data-guest="Rahim Chowdhury" data-play="27" data-src="assets/audio/night-shift-sample.mp3" data-tile="cocoa" data-title="Signal Tower" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 027</span><span class="dot"></span><span>46 min</span><span class="dot"></span><time datetime="2025-10-23">Oct 23</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Signal Tower</a></h2>
+<p class="episode-guest">with Rahim Chowdhury, railway signal operator</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="flour on everything bruno ferreira pastry chef" data-season="3" data-topic="food">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--burnt">
+<span class="tile-ep">Ep. 26 <span class="dot"></span> S3</span>
+<span class="tile-title">Flour on Everything</span>
+<span class="tile-num">026</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 26, Flour on Everything" aria-pressed="false" class="tile-play" data-duration="2380" data-guest="Bruno Ferreira" data-play="26" data-src="assets/audio/night-shift-sample.mp3" data-tile="burnt" data-title="Flour on Everything" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 026</span><span class="dot"></span><span>40 min</span><span class="dot"></span><time datetime="2025-10-16">Oct 16</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Flour on Everything</a></h2>
+<p class="episode-guest">with Bruno Ferreira, pastry chef</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="night vet daniel kowalski emergency veterinarian" data-season="3" data-topic="health">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--rust">
+<span class="tile-ep">Ep. 25 <span class="dot"></span> S3</span>
+<span class="tile-title">Night Vet</span>
+<span class="tile-num">025</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 25, Night Vet" aria-pressed="false" class="tile-play" data-duration="3060" data-guest="Daniel Kowalski" data-play="25" data-src="assets/audio/night-shift-sample.mp3" data-tile="rust" data-title="Night Vet" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 025</span><span class="dot"></span><span>51 min</span><span class="dot"></span><time datetime="2025-10-09">Oct 9</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">Night Vet</a></h2>
+<p class="episode-guest">with Daniel Kowalski, emergency veterinarian</p>
+</div>
+</li>
+<li class="episode-card" data-episode-card="" data-reveal="" data-search="the lamplighter thomas reed street light technician" data-season="3" data-topic="city">
+<div class="episode-art">
+<div aria-hidden="true" class="tile tile--tangerine">
+<span class="tile-ep">Ep. 24 <span class="dot"></span> S3</span>
+<span class="tile-title">The Lamplighter</span>
+<span class="tile-num">024</span>
+<span class="tile-side">Night Shift</span>
+</div>
+<button aria-label="Play episode 24, The Lamplighter" aria-pressed="false" class="tile-play" data-duration="2280" data-guest="Thomas Reed" data-play="24" data-src="assets/audio/night-shift-sample.mp3" data-tile="tangerine" data-title="The Lamplighter" data-url="episode.html" type="button">
+<svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg>
+</button>
+</div>
+<div class="episode-body">
+<p class="episode-meta"><span>Ep. 024</span><span class="dot"></span><span>38 min</span><span class="dot"></span><time datetime="2025-10-02">Oct 2</time></p>
+<h2 class="episode-title"><a class="stretched-link" href="episode.html">The Lamplighter</a></h2>
+<p class="episode-guest">with Thomas Reed, street light technician</p>
+</div>
+</li>
+</ul>
+<p class="archive-empty" data-archive-empty="" hidden="">No episodes match. Try another topic, or <button class="archive-reset" data-archive-reset="" type="button">clear the filters</button>.</p>
+<div class="archive-more">
+<button class="btn btn-secondary" data-archive-more="" hidden="" type="button">Show more episodes</button>
+</div>
+<p class="archive-note">Seasons 1 and 2 (episodes 1 to 23) are in the members' archive. <a class="link" href="membership.html">Become a member</a> to hear them.</p>
+</div>
+</section>
+<section aria-labelledby="cta-title" class="cta-band tone-accent" data-section="cta-newsletter" id="subscribe">
+<div class="container cta-inner">
+<div>
+<p class="eyebrow">The Dispatch <span class="dot"></span> Free, weekly</p>
+<h2 class="h2" id="cta-title">Clock in with us.</h2>
+<p class="lede">One email every Thursday: the new episode, the transcript, and one thing we heard that did not make the cut. Subscribing to the show is free, always.</p>
+</div>
+<div>
+<form action="#" class="inline-form" method="post" novalidate="" onsubmit="event.preventDefault(); event.stopImmediatePropagation(); this.querySelector('[data-preview-status]').textContent='Preview only. No information was sent.'; return false;">
+<div class="field">
+<label class="visually-hidden" for="cta-email">Email address</label>
+<div class="input-row">
+<input aria-describedby="cta-email-hint" autocomplete="email" class="input" id="cta-email" name="email" placeholder="you@example.com" required="" type="email"/>
+<button class="btn btn-ink" type="submit">Subscribe free</button>
+</div>
+</div>
+<p class="form-hint" id="cta-email-hint">No spam, no ads. Unsubscribe in one click.</p>
+<p class="form-status" data-form-status="" hidden="" role="status"></p>
+<p data-preview-status="" role="status">Preview only — submission is not connected.</p></form>
+<p class="cta-alt">Or <a href="episode.html">listen to the latest episode</a> right now.</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer" data-section="footer-main">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a aria-label="Night Shift, home" class="brand" href="index.html">
+<svg aria-hidden="true" class="brand-mark" focusable="false" viewbox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 9.3 11.4A7.5 7.5 0 0 1 12.7 2.5z" fill="currentColor"></path></svg>
+<span>Night Shift</span>
+</a>
+<p class="footer-blurb">A weekly interview show about the people who work while the city sleeps. Made in a small room, late, by two people who used to work nights too.</p>
+<ul aria-label="Follow the show" class="socials">
+<li><a aria-label="RSS feed" href="#subscribe"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M4 19a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M4 4a16 16 0 0 1 16 16"></path><path d="M4 11a9 9 0 0 1 9 9"></path></svg></a></li>
+<li><a aria-label="Email us" href="contact.html"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10"></path><path d="M3 7l9 6l9 -6"></path></svg></a></li>
+<li><a aria-label="Listener line" href="contact.html#pitch"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"></path></svg></a></li>
+<li><a aria-label="All episodes" href="episodes.html"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 5a3 3 0 0 1 3 -3a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3a3 3 0 0 1 -3 -3l0 -5"></path><path d="M5 10a7 7 0 0 0 14 0"></path><path d="M8 21l8 0"></path><path d="M12 17l0 4"></path></svg></a></li>
+</ul>
+</div>
+<nav aria-label="Show" class="footer-col">
+<h2>Show</h2>
+<ul>
+<li><a href="episodes.html">All episodes</a></li>
+<li><a href="episode.html">Latest episode</a></li>
+<li><a href="about.html">About the show</a></li>
+<li><a href="live.html">Live shows</a></li>
+</ul>
+</nav>
+<nav aria-label="Support" class="footer-col">
+<h2>Support</h2>
+<ul>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="membership.html#gift">Gift a membership</a></li>
+<li><a href="advertise.html">Advertise</a></li>
+<li><a href="contact.html#pitch">Pitch a story</a></li>
+</ul>
+</nav>
+<nav aria-label="More" class="footer-col">
+<h2>More</h2>
+<ul>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="footer-col footer-news">
+<h2>The Dispatch</h2>
+<p>The new episode and one story that did not make the cut, every Thursday.</p>
+<form action="#" class="inline-form footer-form" method="post" novalidate="" onsubmit="event.preventDefault(); event.stopImmediatePropagation(); this.querySelector('[data-preview-status]').textContent='Preview only. No information was sent.'; return false;">
+<div class="field">
+<label class="visually-hidden" for="footer-email">Email address</label>
+<div class="input-row">
+<input autocomplete="email" class="input" id="footer-email" name="email" placeholder="you@example.com" required="" type="email"/>
+<button aria-label="Subscribe" class="btn btn-primary" type="submit"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12l14 0"></path><path d="M13 18l6 -6"></path><path d="M13 6l6 6"></path></svg></button>
+</div>
+</div>
+<p class="form-status" data-form-status="" hidden="" role="status"></p>
+<p data-preview-status="" role="status">Preview only — submission is not connected.</p></form>
+</div>
+</div>
+<div class="footer-legal">
+<p>© 2026 Night Shift Media. Illustrative podcast concept; sample audio and editorial content.</p>
+<ul>
+<li><a href="privacy.html">Privacy</a></li>
+<li><a href="terms.html">Terms</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<div class="mini-player" data-mini-player="" hidden="">
+<div aria-hidden="true" class="tile tile--micro tile--tangerine" data-mini-tile=""><span class="tile-ep">Ep.</span><span class="tile-num" data-mini-num="">047</span></div>
+<div class="mini-info">
+<p class="mini-kicker" data-mini-kicker="">Now playing</p>
+<p class="mini-title"><a data-mini-title="" href="episode.html">Night Shift</a></p>
+</div>
+<div class="mini-controls">
+<button aria-label="Back 15 seconds" class="ctl ctl-skip" data-mini-skip="-15" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M8 20h2a1 1 0 0 0 1 -1v-1a1 1 0 0 0 -1 -1h-2v-3h3"></path><path d="M15 18a6 6 0 1 0 0 -12h-11"></path><path d="M5 14v6"></path><path d="M7 9l-3 -3l3 -3"></path></svg></button>
+<button aria-label="Play" aria-pressed="false" class="ctl ctl-play" data-mini-toggle="" type="button"><svg aria-hidden="true" class="ic ic-play" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"></path></svg><svg aria-hidden="true" class="ic ic-pause" fill="currentColor" focusable="false" viewbox="0 0 24 24"><path d="M9 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path><path d="M17 4h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2z"></path></svg></button>
+<button aria-label="Forward 15 seconds" class="ctl ctl-skip" data-mini-skip="15" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M17 9l3 -3l-3 -3"></path><path d="M9 18a6 6 0 1 1 0 -12h11"></path><path d="M16 20h2a1 1 0 0 0 1 -1v-1a1 1 0 0 0 -1 -1h-2v-3h3"></path><path d="M13 14v6"></path></svg></button>
+<button aria-label="Close the player" class="ctl mini-close" data-mini-close="" type="button"><svg aria-hidden="true" class="ic" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6l-12 12"></path><path d="M6 6l12 12"></path></svg></button>
+</div>
+<div class="mini-bar">
+<span data-mini-current="">0:00</span>
+<div aria-label="Position in episode" aria-valuemax="0" aria-valuemin="0" aria-valuenow="0" aria-valuetext="0:00" class="mini-track" data-mini-track="" role="slider" tabindex="0"></div>
+<span data-mini-total="">0:00</span>
+</div>
+</div>
+<script defer="" src="assets/js/app.min.js"></script>
+</body>
+</html>
